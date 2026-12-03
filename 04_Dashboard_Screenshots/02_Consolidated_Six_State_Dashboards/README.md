@@ -1,9 +1,14 @@
-# Consolidated Six-State Dashboard Analysis
+# Dashboard Previews
 
-This folder contains screenshots of the five Power BI dashboards developed from the combined datasets of Lagos, Kaduna, Kano, Oyo, Enugu and Rivers States.
+## 1. National Party Performance
 
-The dashboards provide comparative insights into national party performance, voter participation, electoral data quality, state-level electoral patterns and overall election analysis.
+## 2. Party Performance and Political Geography Analysis
 
+## 3. Voter Turnout and Participation Analysis
+
+## 4. Electoral Data Quality and Integrity Analysis
+
+## 5. Overall Election Analysis
 ## Dashboard Previews
 
 ### 1. National Party Performance
