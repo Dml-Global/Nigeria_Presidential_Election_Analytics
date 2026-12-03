@@ -76,6 +76,20 @@ The project provides a structured view of electoral performance across six Niger
 
 ## Author
 
+## Detailed Project Documentation
+
+The following documents provide further information on the project's design, technical implementation, analytical processes and findings.
+
+| Documentation | Description |
+|---|---|
+| [Project Overview](05_Project_Documentation/01_Project_Overview.md) | Project background, objectives, geographical scope and analytical focus. |
+| [Data Preparation and Methodology](05_Project_Documentation/02_Data_Preparation_and_Methodology.md) | Dataset organisation, cleaning, transformation and preparation procedures. |
+| [Data Modelling and DAX](05_Project_Documentation/03_Data_Modelling_and_DAX.md) | Power BI data modelling, calculated measures, DAX formulas and analytical calculations. |
+| [Dashboard Development](05_Project_Documentation/04_Dashboard_Development.md) | Dashboard design, visualisations, interactive features and development process. |
+| [Key Findings and Insights](05_Project_Documentation/05_Key_Findings_and_Insights.md) | Major electoral patterns, comparative findings and analytical insights. |
+| [Limitations and Recommendations](05_Project_Documentation/06_Limitations_and_Recommendations.md) | Project limitations, data reliability considerations and recommendations. |
+
+
 **DML Global Influence Ltd**
 
 Data Analytics | Business Intelligence | Research
