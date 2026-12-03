@@ -9,7 +9,6 @@
 ## 4. Electoral Data Quality and Integrity Analysis
 
 ## 5. Overall Election Analysis
-## Dashboard Previews
 
 ### 1. National Party Performance
 ![National Party Performance](01_National_Party_Performance.png)
