@@ -74,8 +74,6 @@ Explore the dashboard screenshots for each state:
 
 The project provides a structured view of electoral performance across six Nigerian states. It demonstrates how data analytics and interactive dashboards can support the exploration of election results, voter participation, political competition and electoral data quality.
 
-## Author
-
 ## Detailed Project Documentation
 
 The following documents provide further information on the project's design, technical implementation, analytical processes and findings.
@@ -89,6 +87,7 @@ The following documents provide further information on the project's design, tec
 | [Key Findings and Insights](05_Project_Documentation/05_Key_Findings_and_Insights.md) | Major electoral patterns, comparative findings and analytical insights. |
 | [Limitations and Recommendations](05_Project_Documentation/06_Limitations_and_Recommendations.md) | Project limitations, data reliability considerations and recommendations. |
 
+## Author
 
 **DML Global Influence Ltd**
 
